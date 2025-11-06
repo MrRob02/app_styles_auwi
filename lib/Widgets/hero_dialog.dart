@@ -32,7 +32,7 @@ class HeroDialog extends StatelessWidget {
     return GestureDetector(
       onTap: Get.back,
       child: Scaffold(
-        backgroundColor: Colors.black.withOpacity(0.9),
+        backgroundColor: Colors.black.withAlpha(230),
         body: SafeArea(
           child: Padding(
             padding: const EdgeInsets.all(20),
